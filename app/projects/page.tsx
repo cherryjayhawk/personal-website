@@ -39,6 +39,7 @@ import agrofit from "@/public/agrofit.png";
 import crm from "@/public/crm.png";
 import kiva from "@/public/kiva.png";
 import cast from "@/public/bpsdm.png";
+import siapgrek from "@/public/siapgrek.png";
 
 export const metadata: Metadata = {
   title: "Projects",
@@ -158,7 +159,7 @@ const ProjectPage: React.FC = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 min-w-full min-h-dvh">
             <div className="flex flex-col justify-end md:justify-center min-w-full gap-4 px-12 pb-8 md:p-8">
               <FadeInForwards>
-                <Image src={kiva} alt="" loading="eager" />
+                <Image src={siapgrek} alt="" loading="eager" />
               </FadeInForwards>
             </div>
             <div className="flex flex-col justify-start md:justify-center min-w-full gap-4 px-12 md:p-8">
