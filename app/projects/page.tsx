@@ -15,6 +15,7 @@ import {
   Expressjs,
   FastAPI,
   FFMPEG,
+  Golang,
   GraphQL,
   Hono,
   Laravel,
@@ -23,6 +24,7 @@ import {
   MySQL,
   Nextjs,
   PostgreSQL,
+  Python,
   Redis,
   Sanity,
   Supabase,
@@ -72,9 +74,10 @@ const ProjectPage: React.FC = () => {
               <FadeInUp duration={1.2}>
                 <div className="flex gap-4">
                   <Nextjs />
-                  <Supabase />
-                  <Astro />
+                  <Golang />
                   <Hono />
+                  <Astro />
+                  <Supabase />
                   <Redis />
                 </div>
               </FadeInUp>
@@ -85,6 +88,12 @@ const ProjectPage: React.FC = () => {
                     className="underline"
                   >
                     Demo
+                  </a>
+                  <a
+                    href="https://github.com/cherryjayhawk/kivaai"
+                    className="underline"
+                  >
+                    GitHub
                   </a>
                 </div>
               </FadeInForwards>
@@ -126,8 +135,68 @@ const ProjectPage: React.FC = () => {
               </FadeInUp>
               <FadeInForwards delay={0.8}>
                 <div className="flex gap-4">
-                  <a href="https://videocast.my.id" className="underline">
-                    Demo
+                  <a
+                    href="https://vms-bpsdm.kemhan.go.id/"
+                    className="underline"
+                  >
+                    Live
+                  </a>
+                  <a
+                    href="http://muhbintangr.my.id/projects"
+                    className="text-red-600"
+                  >
+                    NDA
+                  </a>
+                </div>
+              </FadeInForwards>
+            </div>
+          </div>
+        </ProjectSection>
+
+        {/* SIAPGREK */}
+        <ProjectSection>
+          <div className="grid grid-cols-1 md:grid-cols-2 min-w-full min-h-dvh">
+            <div className="flex flex-col justify-end md:justify-center min-w-full gap-4 px-12 pb-8 md:p-8">
+              <FadeInForwards>
+                <Image src={kiva} alt="" loading="eager" />
+              </FadeInForwards>
+            </div>
+            <div className="flex flex-col justify-start md:justify-center min-w-full gap-4 px-12 md:p-8">
+              <FadeInForwards duration={1.2}>
+                <h1 className="text-xl md:text-2xl font-bold">SiapGrek</h1>
+              </FadeInForwards>
+              <FadeInRight duration={1.2}>
+                <p className="text-sm text-justify md:text-start md:text-base">
+                  An IoT-based orchid monitoring and cultivation recommendation
+                  system that collects real-time environmental and
+                  growing-medium data from greenhouse sensors. Integrated with a
+                  RAG pipeline and a custom MCP server, it provides AI-driven
+                  cultivation recommendations by combining knowledge from orchid
+                  cultivation guides, location-specific weather data, and
+                  historical disease records to support informed plant care and
+                  greenhouse management.
+                </p>
+              </FadeInRight>
+              <FadeInUp duration={1.2}>
+                <div className="flex gap-4">
+                  <Nextjs />
+                  <Golang />
+                  <Python />
+                  <Hono />
+                  <PostgreSQL />
+                  <Redis />
+                </div>
+              </FadeInUp>
+              <FadeInForwards delay={0.8}>
+                <div className="flex gap-4">
+                  <a href="siapgrek.site" className="underline">
+                    Live
+                  </a>
+                  <a
+                    href="https://github.com/cherryjayhawk/siapgrek-be"
+                    className="underline"
+                  >
+                    GitHub
                   </a>
                 </div>
               </FadeInForwards>
@@ -174,8 +243,11 @@ const ProjectPage: React.FC = () => {
                   <a href="https://fpq-web.vercel.app/" className="underline">
                     Demo
                   </a>
-                  <a href="http://" className="underline">
-                    GitHub
+                  <a
+                    href="http://muhbintangr.my.id/projects"
+                    className="text-red-600"
+                  >
+                    NDA
                   </a>
                 </div>
               </FadeInForwards>
@@ -223,8 +295,8 @@ const ProjectPage: React.FC = () => {
                   >
                     Demo
                   </a>
-                  <a href="http://" className="underline">
-                    GitHub
+                  <a href="http://" className="text-red-600">
+                    NDA
                   </a>
                 </div>
               </FadeInForwards>
