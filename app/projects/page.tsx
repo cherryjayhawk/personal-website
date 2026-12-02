@@ -296,8 +296,8 @@ const ProjectPage: React.FC = () => {
                   >
                     Demo
                   </a>
-                  <a href="http://" className="text-red-600">
-                    NDA
+                  <a href="https://github.com/cherryjayhawk/sems-website" className="underline">
+                    GitHub
                   </a>
                 </div>
               </FadeInForwards>
